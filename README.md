@@ -1,7 +1,7 @@
 <h1 align="center">Moeyo777</h1>
 
 <p align="center">
-  Building small, carefully made tools for the web.<br>
+  Building small, carefully made tools for the web and the Windows desktop.<br>
   Focused on clean interfaces, accessibility, and privacy by default.
 </p>
 
@@ -10,11 +10,31 @@
   <img src="https://img.shields.io/badge/CSS-1d1d1f?style=flat-square&logo=css&logoColor=white" alt="CSS">
   <img src="https://img.shields.io/badge/JavaScript-1d1d1f?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
   <img src="https://img.shields.io/badge/GitHub_Pages-1d1d1f?style=flat-square&logo=github&logoColor=white" alt="GitHub Pages">
+  <img src="https://img.shields.io/badge/Rust-1d1d1f?style=flat-square&logo=rust&logoColor=white" alt="Rust">
 </p>
 
 ---
 
-## Featured project
+## Featured projects
+
+### <img src="https://raw.githubusercontent.com/Moeyo777/Wedget/main/docs/icon.png" width="24" alt=""> [Wedget](https://github.com/Moeyo777/Wedget) · [Download](https://github.com/Moeyo777/Wedget/releases/latest)
+
+A quiet widget bar that rests on the left edge of the Windows screen.
+Clocks, weather, music, battery and timers, one glance away.
+
+<a href="https://github.com/Moeyo777/Wedget">
+  <img src="https://raw.githubusercontent.com/Moeyo777/Wedget/main/docs/picker.png" alt="Wedget widget picker" width="720">
+</a>
+
+| | |
+|---|---|
+| **Widgets** | 33 widgets in six groups: clock and date, weather, media, apps and files, system, and productivity |
+| **Out of the way** | Steps aside for full-screen games and video, and lets clicks outside the bar reach the window behind it |
+| **Light** | Redraws only when something on screen changes |
+| **Weather** | Open-Meteo with no API key, located through Windows location permission or a chosen city |
+| **Engineering** | Rust, egui and the Win32 API, with pinned dependency versions |
+
+<br>
 
 ### [DayFlip](https://github.com/Moeyo777/DayFlip) · [Live demo](https://moeyo777.github.io/DayFlip/)
 
@@ -40,7 +60,7 @@ Each day, yesterday's sheet tears away and today's appears.
 
 - **Small and complete.** Ship one focused tool and finish it properly before starting the next.
 - **Accessible by default.** Keyboard shortcuts, visible focus, screen-reader text and reduced-motion support.
-- **Private by default.** No accounts, no tracking, and no personal data leaving the browser.
+- **Private by default.** No accounts, no tracking, and no personal data leaving the device.
 - **Documented.** Every project has a clear README, a design system document and versioned releases.
 
 ---
