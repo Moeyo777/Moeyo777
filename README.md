@@ -36,7 +36,7 @@ Clocks, weather, music, battery and timers, one glance away.
 
 <br>
 
-### [DayFlip](https://github.com/Moeyo777/DayFlip) · [Live demo](https://moeyo777.github.io/DayFlip/)
+### [DayFlip](https://github.com/Moeyo777/DayFlip) · [Website](https://dayflip.pages.dev) · [Live demo](https://moeyo777.github.io/DayFlip/)
 
 A browser start page modeled on the Korean tear-off daily calendar (일력).
 Each day, yesterday's sheet tears away and today's appears.
@@ -61,7 +61,7 @@ Each day, yesterday's sheet tears away and today's appears.
 - **Small and complete.** Ship one focused tool and finish it properly before starting the next.
 - **Accessible by default.** Keyboard shortcuts, visible focus, screen-reader text and reduced-motion support.
 - **Private by default.** No accounts, no tracking, and no personal data leaving the device.
-- **Documented.** Every project has a clear README, a design system document and versioned releases.
+- **Documented.** Every project has a clear README and versioned releases.
 
 ---
 
